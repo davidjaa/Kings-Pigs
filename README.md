@@ -1,2 +1,3 @@
 # Kings-Pigs
-Some random game
+Some random pig fight game
+https://davidjaa.itch.io/kingspigs
